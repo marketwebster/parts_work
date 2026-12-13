@@ -1,17 +1,16 @@
-# parts_work
+# Parts Work
 
-A new Flutter project.
+Parts Work is a private place to write a conversation between parts of yourself.
 
-## Getting Started
+You choose a few parts, name them if you want, and write in each part’s voice. The messages stay on the phone. You can leave and come back to the same conversation, and you can export it as plain text when you want a copy.
 
-This project is a starting point for a Flutter application.
+People have always learned something by letting more than one part of themselves speak. This app keeps that conversation, so it does not disappear when you stop writing.
 
-A few resources to get you started if this is your first Flutter project:
+## Run
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+The entry point is `lib/main.dart`. From this folder:
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
